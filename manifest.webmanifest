@@ -1,0 +1,25 @@
+{
+  "name": "Exorcist · The Fallen Veil",
+  "short_name": "Exorcist",
+  "description": "A noite mais longa de Vespera. Um RPG de exorcistas e um Arcade de sobrevivência.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#040a19",
+  "theme_color": "#071027",
+  "icons": [
+    {
+      "src": "192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "id": "./"
+}
