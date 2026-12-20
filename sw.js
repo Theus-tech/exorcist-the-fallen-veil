@@ -1,5 +1,5 @@
 const scope=self.registration.scope
-const key='exorcist:'+scope+':',version='7bec26c469189422',cacheId=key+version
+const key='exorcist:'+scope+':',version='a399d6a510749b75',cacheId=key+version
 const files=['index.html','manifest.webmanifest','192.png','512.png'].map(f=>new URL(f,scope).href)
 async function fill(){
  const c=await caches.open(cacheId)
